@@ -14,10 +14,10 @@ A graphical tool that diagrams and edits Laravel eloquent models.
 
 ## Installation
 
-Install the package using composer:
+Install the package using composer with the **--dev** flag. 
 
 ```bash
-composer require draftsmaninc/draftsman
+composer require --dev draftsmaninc/draftsman
 ```
 
 Publish the config file via the vendor:publish command:
