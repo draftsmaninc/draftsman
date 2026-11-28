@@ -2,7 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/draftsman/favicon.svg" />
+      <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+      <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+      <link rel="icon" href="/draftsman/favicon.ico" sizes="any">
+      <link rel="icon" href="/draftsman/favicon.svg" type="image/svg+xml">
+      <link rel="icon"  type="image/svg+xml" sizes="any" href="./favicon-white.svg" media="(prefers-color-scheme: dark)">
+      <link rel="apple-touch-icon" href="/draftsman/apple-touch-icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -32,9 +37,8 @@
           edges: [],
       }
     </script>
-    <script type="module" crossorigin src="/draftsman/assets/main-Cv_9cqJR.js"></script>
-    <link rel="modulepreload" crossorigin href="/draftsman/assets/preload-helper-gryCr1UA.js">
-    <link rel="stylesheet" crossorigin href="/draftsman/assets/main-DdbmsPhH.css">
+    <script type="module" crossorigin src="/draftsman/assets/main-BfMiCH5B.js"></script>
+    <link rel="stylesheet" crossorigin href="/draftsman/assets/main-Crvqi06Z.css">
   </head>
   <body>
       <div class="relative flex w-full flow-schema-designer-frame" style="height: calc(100vh);"
@@ -64,8 +68,12 @@
            }">
           <div style="height: calc(100vh);" class="flow-container"
                x-data="flowCanvas(window._draftsmanInit)" x-init="window._draftsman = $flow">
-              <div x-flow-loading class="loading-animation" style="display: none">
-                  <img src="/draftsman/extended-measuring-tape-sky2.svg" alt="Draftsman" style="width: 33%" />
+              <div x-flow-loading style="display: none">
+                  <!-- Snap-back tape: static case + tape images, animated in style.css (.tape-loader). -->
+                  <div class="tape-loader" role="img" aria-label="Draftsman">
+                      <img src="/draftsman/tape-loader-case.svg" alt="" />
+                      <div class="tape-loader-window"><img class="tape-loader-blade" src="/draftsman/tape-loader-blade.svg" alt="" /></div>
+                  </div>
               </div>
               <div x-flow-viewport>
                   <template x-for="node in nodes" :key="node.id">
@@ -199,9 +207,9 @@
               <!-- ===== Sidebar header: logo + graph switcher ===== -->
               <div class="flex flex-col gap-1 border-sidebar-border p-2">
                   <span class="flex items-center gap-2 rounded-md -ml-1.5 px-2 py-1.5">
-                      <img src="/draftsman/draftsman-tape-logo-sky2-sm.svg" alt="Draftsman" class="flex size-7" />
+                      <img src="/draftsman/draftsman-tape-logo-sky3d-sm.svg" alt="Draftsman" class="flex size-7" />
                       <span class="grid flex-1 text-left text-[1.25rem] -mt-1">
-                          <span class="font-lexend font-light text-draftsman tracking-wider">Draftsman</span>
+                          <span class="font-lexend text-draftsman tracking-wide">Draftsman</span>
                       </span>
                       <!-- Search models + attributes -->
                       <button
