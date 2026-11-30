@@ -1,6 +1,6 @@
 # Draftsman Terms of Service and License Agreement
 
-Last Updated: July 27, 2026
+Last Updated: November 30, 2026
 
 ## Introduction
 
@@ -103,7 +103,7 @@ You cannot:
 
 ## Trials
 
-Every new account starts with a 14-day free trial — no credit card required. When the trial ends,
+Every new account starts with a 30-day free trial — no credit card required. When the trial ends,
 continued use of Draftsman requires an active subscription.
 
 ## Intellectual Property
@@ -134,8 +134,8 @@ related to your use of Draftsman.
 
 ## Refund Policy
 
-We offer a 14-day, no-questions-asked refund policy. If you're unsatisfied with Draftsman for any
-reason, you can request a full refund within 14 days of your purchase. To initiate a refund,
+We offer a 30-day, no-questions-asked refund policy. If you're unsatisfied with Draftsman for any
+reason, you can request a full refund within 30 days of your purchase. To initiate a refund,
 please contact us.
 
 ## Governing Law
